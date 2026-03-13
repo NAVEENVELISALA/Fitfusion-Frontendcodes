@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Left Paw -->
+    <group
+        android:translateX="-2.5"
+        android:translateY="2">
+        <!-- Main Pad -->
+        <path
+            android:fillColor="#FF6D00"
+            android:pathData="M8,14 A3,3.5 0 0,0 8,7 A3,3.5 0 0,0 8,14Z" />
+
+        <!-- Toes -->
+        <path android:fillColor="#FF6D00" android:pathData="M5,7.5m-0.9,0a0.9,0.9 0,1 1,1.8 0a0.9,0.9 0,1 1,-1.8 0" />
+        <path android:fillColor="#FF6D00" android:pathData="M7,6m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0" />
+        <path android:fillColor="#FF6D00" android:pathData="M9,6m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0" />
+        <path android:fillColor="#FF6D00" android:pathData="M11,7.5m-0.9,0a0.9,0.9 0,1 1,1.8 0a0.9,0.9 0,1 1,-1.8 0" />
+    </group>
+
+    <!-- Right Paw -->
+    <group
+        android:translateX="6.5"
+        android:translateY="-1">
+        <!-- Main Pad -->
+        <path
+            android:fillColor="#FF6D00"
+            android:pathData="M8,14 A3,3.5 0 0,0 8,7 A3,3.5 0 0,0 8,14Z" />
+
+        <!-- Toes -->
+        <path android:fillColor="#FF6D00" android:pathData="M5,7.5m-0.9,0a0.9,0.9 0,1 1,1.8 0a0.9,0.9 0,1 1,-1.8 0" />
+        <path android:fillColor="#FF6D00" android:pathData="M7,6m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0" />
+        <path android:fillColor="#FF6D00" android:pathData="M9,6m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0" />
+        <path android:fillColor="#FF6D00" android:pathData="M11,7.5m-0.9,0a0.9,0.9 0,1 1,1.8 0a0.9,0.9 0,1 1,-1.8 0" />
+    </group>
+</vector>

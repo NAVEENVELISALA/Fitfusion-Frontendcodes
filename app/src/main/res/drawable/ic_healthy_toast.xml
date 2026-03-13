@@ -1,0 +1,62 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:fillColor="#111827"
+        android:pathData="M0,0h100v100h-100z" />
+    
+    <!-- Plate/Toast area -->
+    <!-- Bread -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M25,25h50v50h-50z" />
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M30,30h40v40h-40z" />
+        
+    <!-- Bananas (Converted circle tags to path tags) -->
+    <!-- Banana 1 (cx=40, cy=40, r=6) -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M34,40 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- Banana 2 (cx=60, cy=40, r=6) -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M54,40 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- Banana 3 (cx=40, cy=60, r=6) -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M34,60 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- Banana 4 (cx=60, cy=60, r=6) -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M54,60 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- Banana 5 (cx=50, cy=50, r=6) -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M44,50 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    
+    <!-- Seeds/Toppings (Converted circle tags to path tags) -->
+    <!-- Seed 1 (cx=35, cy=35, r=1) -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M34,35 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <!-- Seed 2 (cx=45, cy=35, r=1) -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M44,35 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <!-- Seed 3 (cx=40, cy=45, r=1) -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M39,45 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <!-- Seed 4 (cx=60, cy=65, r=1) -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M59,65 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <!-- Seed 5 (cx=55, cy=55, r=1) -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M54,55 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+</vector>
